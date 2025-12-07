@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+
+# Environment marker files (optional but recommended)
+.python-version
+
+# OS / editor / IDE related files
+.DS_Store    # macOS
+.vscode/
+.idea/
+
+# Logs, temporary files, etc.
+*.log
+*.tmp
